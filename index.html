@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC SHOP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header>
+    <div class="logo">🔥 PC SHOP</div>
+    <nav>
+        <a href="#">Головна</a>
+        <a href="#">Каталог</a>
+        <a href="#">Про нас</a>
+        <a href="#">Контакти</a>
+        <button id="cartButton" class="cart-link">Кошик</button>
+        <img class="n" src="img/image 2.png">
+    </nav>
+</header>
+
+
+<section class="hero">
+    <div class="overlay">
+        <h1>Комп'ютери та ноутбуки</h1>
+        <p>Для роботи та ігор</p>
+        <button>Дізнатись більше</button>
+    </div>
+</section>
+
+
+<section class="categories">
+    <div class="card">Ноутбуки</div>
+    <img class="img8" src="img/Rectangle 7.png">
+    <div class="card">ПК та Моноблоки</div>
+    <img class="img10" src="img/Rectangle 5.png">
+    <div class="card">Комплектуючі</div>
+    <img src="img9" src="img/Rectangle 7 (1).png">
+</section>
+
+
+<section class="products">
+    <h2>Популярні товари</h2>
+    <div class="product-grid">
+        <div class="product-card">
+            <img class="product-img" src="img/Rectangle 6.png" alt="ігровий PC">
+            <div class="product-info">
+                <div class="product-title">Ігровий PC</div>
+                <div class="product-price">32500</div>
+                <button class="add-to-cart" data-name="Ігровий PC" data-price="32500">Додати в кошик</button>
+            </div>
+        </div>
+
+
+        <div class="product-card">
+            <img class="product-img" src="img/Rectangle 17.png" alt="RTX 3070">
+            <div class="product-info">
+                <div class="product-title">RTX 3070</div>
+                <div class="product-price">18200</div>
+                <button class="add-to-cart" data-name="RTX 3070" data-price="18200">Додати в кошик</button>
+            </div>
+        </div>
+
+
+        <div class="product-card">
+            <img class="product-img" src="img/image 3.png" alt="Ноутбук ASUS">
+            <div class="product-info">
+                <div class="product-title">Ноутбук ASUS</div>
+                <div class="product-price">25999</div>
+                <button class="add-to-cart" data-name="Ноутбук ASUS" data-price="25999">Додати в кошик</button>
+            </div>
+        </div>
+
+
+        <div class="product-card">
+            <img class="product-img" src="img/Rectangle 14.png" alt="Монітори">
+            <div class="product-info">
+                <div class="product-title">Монітори</div>
+                <div class="product-price">10999</div>
+                <button class="add-to-cart" data-name="Монітори" data-price="10999">Додати в кошик</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="why">
+    <h2>Чому обирають нас?</h2>
+    <div class="features">
+        <div class="feature">Гарантія якості</div>
+        <img class="img5" src="/Project/img/Rectangle 21.png">
+        <div class="feature">Швидка доставка</div>
+        <img class="img6" src="/Project/img/Rectangle 23.png">
+        <div class="feature">Підтримка 24/7</div>
+        <img class="img7" src="/Project/img/Rectangle 22.png">
+    </div>
+</section>
+
+
+    <div id="cartPanel" class="cart-panel" aria-hidden="true">
+        <div class="cart-panel__backdrop" id="cartBackdrop"></div>
+        <aside class="cart-panel__content" role="dialog" aria-label="Кошик" aria-modal="true">
+            <button id="closeCart" class="cart-close" aria-label="Закрити кошик">✕</button>
+            <h2>Кошик</h2>
+            <div id="cartItems" class="cart-items">Порожній</div>
+        </aside>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
+
